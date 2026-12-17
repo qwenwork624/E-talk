@@ -1,0 +1,32 @@
+[
+  {
+    "content": "数据层契约加 deleteMessage（types/memory/http）",
+    "id": "1",
+    "status": "in_progress",
+    "skills": []
+  },
+  {
+    "content": "chat-store 加 actions.recallMessage 两分钟规则",
+    "id": "2",
+    "status": "pending",
+    "skills": []
+  },
+  {
+    "content": "ChatWindow Bubble 长按撤回 UI",
+    "id": "3",
+    "status": "pending",
+    "skills": []
+  },
+  {
+    "content": "GitHub Pages 部署方案替换 Cloudflare/Neon 文档",
+    "id": "4",
+    "status": "pending",
+    "skills": []
+  },
+  {
+    "content": "构建验证 + 打包源码 zip",
+    "id": "5",
+    "status": "pending",
+    "skills": []
+  }
+]
