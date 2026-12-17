@@ -1,0 +1,32 @@
+[
+  {
+    "content": "读取 seed/ChatWindow/MomentsPanel/ChatList/memory 现状",
+    "id": "1",
+    "status": "completed",
+    "skills": []
+  },
+  {
+    "content": "去除演示种子数据 + 长按删除会话",
+    "id": "2",
+    "status": "in_progress",
+    "skills": []
+  },
+  {
+    "content": "表情包面板、图片消息、文件消息真实落地",
+    "id": "3",
+    "status": "in_progress",
+    "skills": []
+  },
+  {
+    "content": "构建验证 + H5 截图验收",
+    "id": "4",
+    "status": "pending",
+    "skills": []
+  },
+  {
+    "content": "重新打包源码 zip",
+    "id": "5",
+    "status": "pending",
+    "skills": []
+  }
+]
