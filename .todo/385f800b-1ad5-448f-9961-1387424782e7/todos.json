@@ -1,0 +1,22 @@
+[
+  {
+    "content": "定位主题与头像现状（styles.css/__root/SettingsPanel/Avatar）",
+    "id": "1",
+    "status": "completed",
+    "skills": [
+      "react-design"
+    ]
+  },
+  {
+    "content": "实现工作台深浅色主题联动 + 头像自定义上传",
+    "id": "2",
+    "status": "in_progress",
+    "skills": []
+  },
+  {
+    "content": "构建验证 + 截图验收深浅色与头像效果",
+    "id": "3",
+    "status": "pending",
+    "skills": []
+  }
+]
